@@ -1,0 +1,20 @@
+{
+  "name": "hyunn-kim-ux",
+  "description": "신규 서비스 기획을 위한 멀티 에이전트 Claude Code 플러그인 마켓플레이스",
+  "owner": {
+    "name": "hyunn-kim-ux"
+  },
+  "plugins": [
+    {
+      "name": "service-planning",
+      "description": "신규 서비스 기획용 멀티 에이전트 플러그인 — BA(요구사항 수집·초안), 기획자(UX·비즈니스 리뷰), QA(테스트·엣지케이스 리뷰)가 협업해 한국어 기능 명세서를 생성합니다.",
+      "version": "0.1.0",
+      "author": {
+        "name": "hyunn-kim-ux"
+      },
+      "source": "./service-planning/",
+      "category": "productivity",
+      "keywords": ["planning", "specification", "기획", "명세서", "multi-agent", "review", "korean"]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+# 플러그인이 생성하는 산출물 (사용자 프로젝트에서 생성됨)
+docs/specs/
+
+# OS / 에디터
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
